@@ -21,53 +21,53 @@ Everyone was here
 
 ## 1/29/2023
 
-3:10 Augustine arrives to meeting
-3:30 validated requirements
-3:40 finished ranking requirement priorities
-3:44 submitted assignment part 1
-3:45 github part 2 issues tag
-4:40 Issues completed
-4:40 milestones tag
-4:50 Decided next steps
-4:53 meeting concluded
+* 3:10 Augustine arrives to meeting
+* 3:30 validated requirements
+* 3:40 finished ranking requirement priorities
+* 3:44 submitted assignment part 1
+* 3:45 github part 2 issues tag
+* 4:40 Issues completed
+* 4:40 milestones tag
+* 4:50 Decided next steps
+* 4:53 meeting concluded
 
 Hadi was not here today
 
 
 ## 1/31/2023
 
-5:40 Downloading Android Studio
-5:46 We copied the repository into our systems
-5:51 Figuring out where to start coding
-5:57 Creating files, these are the creation values
-6:05 creating virtual device to test code
-6:10 meeting adjourned
+* 5:40 Downloading Android Studio
+* 5:46 We copied the repository into our systems
+* 5:51 Figuring out where to start coding
+* 5:57 Creating files, these are the creation values
+* 6:05 creating virtual device to test code
+* 6:10 meeting adjourned
 
 
 Hadi and Augustine are absent.
 
 ## 2/7/2023
 
-5:35 Meeting started all present
-5:35 decided to switch to web app
-5:40 decided on languages for project 
-5:41 added Hadi to the github
-6:00 end of meeting
+* 5:35 Meeting started all present
+* 5:35 decided to switch to web app
+* 5:40 decided on languages for project 
+* 5:41 added Hadi to the github
+* 6:00 end of meeting
 
 Everyone was here
 
 ## 2/15/23
-8:38 Meeting has started everyone is present
-8:40 Hadi and friend help answer technical questions from team members
-8:42 Answers Mahin's questions about Javascript syntax
-8:44 Answer Bren'ts questions about Firebase backend
-8:56 Discuusing API needed for score from AI website
-9:00 Discussing best method to store backend data
-9:09 Answered questions regarding the format and syntax of React
-9:14 Deciding back end implementation
-9:16 Clarifying difference between backend and Firebase
-9:33 Discussing initial set up of Java backend system
-11:02 Testing registration and backend
-11:05 Meeting has ended
+* 8:38 Meeting has started everyone is present
+* 8:40 Hadi and friend help answer technical questions from team members
+* 8:42 Answers Mahin's questions about Javascript syntax
+* 8:44 Answer Bren'ts questions about Firebase backend
+* 8:56 Discuusing API needed for score from AI website
+* 9:00 Discussing best method to store backend data
+* 9:09 Answered questions regarding the format and syntax of React
+* 9:14 Deciding back end implementation
+* 9:16 Clarifying difference between backend and Firebase
+* 9:33 Discussing initial set up of Java backend system
+* 11:02 Testing registration and backend
+* 11:05 Meeting has ended
 
 Augustine wasn't here
