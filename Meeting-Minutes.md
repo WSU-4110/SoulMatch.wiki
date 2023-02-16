@@ -53,3 +53,15 @@ Hadi and Augustine are absent.
 5:40 decided on languages for project 
 5:41 added Hadi to the github
 6:00 end of meeting
+
+2/15/23
+8:38 Meeting has started everyone is present
+8:40 Hadi and friend help answer technical questions from team members
+8:42 Answers Mahin's questions about Javascript syntax
+8:44 Answer Bren'ts questions about Firebase backend
+8:56 Discuusing API needed for score from AI website
+9:00 Discussing best method to store backend data
+9:09 Answered questions regarding the format and syntax of React
+9:14 Deciding back end implementation
+9:16 Clarifying difference between backend and Firebase
+
