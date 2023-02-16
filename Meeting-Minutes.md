@@ -64,4 +64,6 @@ Hadi and Augustine are absent.
 9:09 Answered questions regarding the format and syntax of React
 9:14 Deciding back end implementation
 9:16 Clarifying difference between backend and Firebase
+9:33 Discussing initial set up of Java backend system
+11:02 Testing registration
 
