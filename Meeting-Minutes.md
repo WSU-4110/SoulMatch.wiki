@@ -2,20 +2,20 @@
 
 ## 1/20/2023
 
-3:13 PM: Started meeting
-3:24: Considered name change and discussing marketing
-3:30 Decided to use pentagon scoring system
-3:48 Decided to use Android Studio and Java 
-3:50 Deciding on 5 traits to use for pentagon review
-4:00 Division of labour
-4:10 Working on Powerpoint
-4:24 Hadi joined meeting
-4:25 Hadi is assigned to Field Researcher
-4:54 Anirudth left the zoom call
-4:58 Decided on Timeline
-5:12 Added filtering using scoring system feature
-5:13 Add a report system for users
-5:16 Meeting concluded
+* 3:13 PM: Started meeting
+* 3:24: Considered name change and discussing marketing
+* 3:30 Decided to use pentagon scoring system
+* 3:48 Decided to use Android Studio and Java 
+* 3:50 Deciding on 5 traits to use for pentagon review
+* 4:00 Division of labour
+* 4:10 Working on Powerpoint
+* 4:24 Hadi joined meeting
+* 4:25 Hadi is assigned to Field Researcher
+* 4:54 Anirudth left the zoom call
+* 4:58 Decided on Timeline
+* 5:12 Added filtering using scoring system feature
+* 5:13 Add a report system for users
+* 5:16 Meeting concluded
 
 Everyone was here
 
@@ -54,7 +54,9 @@ Hadi and Augustine are absent.
 5:41 added Hadi to the github
 6:00 end of meeting
 
-2/15/23
+Everyone was here
+
+## 2/15/23
 8:38 Meeting has started everyone is present
 8:40 Hadi and friend help answer technical questions from team members
 8:42 Answers Mahin's questions about Javascript syntax
@@ -65,5 +67,7 @@ Hadi and Augustine are absent.
 9:14 Deciding back end implementation
 9:16 Clarifying difference between backend and Firebase
 9:33 Discussing initial set up of Java backend system
-11:02 Testing registration
+11:02 Testing registration and backend
+11:05 Meeting has ended
 
+Augustine wasn't here
