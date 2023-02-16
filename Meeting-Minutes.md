@@ -56,6 +56,9 @@ Hadi and Augustine are absent.
 
 Everyone was here
 
+## 2/14/23
+
+
 ## 2/15/23
 * 8:38 Meeting has started everyone is present
 * 8:40 Hadi and friend help answer technical questions from team members
