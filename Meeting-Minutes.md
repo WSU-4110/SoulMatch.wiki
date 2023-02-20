@@ -57,6 +57,18 @@ Hadi and Augustine are absent.
 Everyone was here
 
 ## 2/14/23
+Meeting minutes 2/14
+
+
+5:30 PM meeting started
+5:35 Hadi arrived
+5:40 started UML design assignment
+5:46 Brent designs UML design while we contribute
+6:10 Brent finishes UML design
+6:13 We start Part 2 assignment
+6:25 Mahin and Hadi work on UseCase Story
+6:35 we assign different features for each of us to write a story on
+6:40 end meeting
 
 
 ## 2/15/23
