@@ -74,3 +74,21 @@ Everyone was here
 * 11:05 Meeting has ended
 
 Augustine wasn't here
+
+
+## 2/19/2023
+
+Hadi Absent
+
+* 4:00pm Meeting Started
+* 4:05 Brent showed others how to run the program with the database implementation
+* 4:10 Showing what each of us has worked on thus far
+* 4:15 Some individual work
+* 4:45 Working at implementing code. Login page going to profile personalization now works.
+* 4:46 Working at bug fixing and implementation of matching page
+* 5:00 Creation of file that updates the database of the user’s inputs
+* 5:20 Working on implementation of splashpage
+* 5:30 Testing homepage.js
+* 5:45 General testing and bugfixes
+* 7:30 Meeting Adjourned
+
