@@ -106,3 +106,16 @@ Hadi Absent
 * 5:45 General testing and bugfixes
 * 7:30 Meeting Adjourned
 
+## 2/20/2023
+
+Mahin Absent
+
+
+* 3:19 meeting started
+* Everyone but Mahin is here
+* 3:25  testing new code
+* 3:40 Bug fixing on Augustine’s computer
+* 4:00 vision for new code
+* 4:15 bug fixing style sheet
+* 4:20 meeting ended
+
