@@ -69,7 +69,7 @@ Everyone was here
 * 6:25 Mahin and Hadi work on UseCase Story
 * 6:35 we assign different features for each of us to write a story on
 * 6:40 end meeting
-Everyone was here
+* Everyone was here
 
 
 ## 2/15/23
