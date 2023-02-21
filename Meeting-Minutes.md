@@ -119,7 +119,7 @@ Mahin Absent
 * 4:15 bug fixing style sheet
 * 4:20 meeting ended
 
-##Same Day Meeting Two
+## Same Day Meeting Two
 
 * 7:10 Started Meeting. Everyone but Anirudth
 * 7:15 Styling sheets fixes
