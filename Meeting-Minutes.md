@@ -127,4 +127,27 @@ Mahin Absent
 * 9:30 made buttons
 * 10:00 ended meeting
 
+Meeting Minutes 2/28/2023
+
+* Everyone here but Hadi
+* 5:30 Meeting Started
+* 5:35 deciding what to do in sprint 2
+1. Make one submit button for all images
+2. Chat System
+3. Implementing AI 
+4. View Profiles in depth
+5. Block and Report Users
+6. View and edit profile
+7. Send notifications when profiles match
+
+Priorities
+
+1. Implementing AI
+2. View self profile and edit
+3. View other profiles in depth
+4. Send notifications when profiles match (figure out later)
+5. Chat system
+6. Block and report
+7. Submit buttons
+8. 6:00 Finished meeting
 
