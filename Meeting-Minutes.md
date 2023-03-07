@@ -140,6 +140,11 @@ Meeting Minutes 2/28/2023
 6. View and edit profile
 7. Send notifications when profiles match
 
+## 03/07/2022
+* 5:42 Sprint Retrospective meeting has started
+* 5:51 Finish sprint 1 retrospective
+* 6:00 Finish meeting
+
 Priorities
 
 1. Implementing AI
@@ -149,5 +154,12 @@ Priorities
 5. Chat system
 6. Block and report
 7. Submit buttons
-8. 6:00 Finished meeting
+8. Clean up Home Page
+9. Clean up matching page
+
+Minimum Goals:
+Chat
+AI
+View Bio
+Report Button
 
