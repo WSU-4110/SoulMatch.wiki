@@ -163,3 +163,10 @@ AI
 View Bio
 Report Button
 
+Meeting Minutes
+
+* 6:01 meeting started: everyone here
+* 6:15 fixed error on my computer
+* 6:25 covered our todo list
+* 6:40 finished meeting
+
