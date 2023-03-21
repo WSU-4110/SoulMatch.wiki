@@ -170,3 +170,9 @@ Meeting Minutes: 3/17/2023
 * 6:25 covered our todo list
 * 6:40 finished meeting
 
+Meeting Minutes 3/20/2023
+
+8:00 Meeting started everyone was here
+8:10 Bug fixes 
+9:00 Fixed About page
+10:00 Ended meeting
