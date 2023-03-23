@@ -127,7 +127,7 @@ Mahin Absent
 * 9:30 made buttons
 * 10:00 ended meeting
 
-## 2/28/2023
+## 2/28/2023 (Sprint 2 Planning)
 
 * Everyone here but Hadi
 * 5:30 Meeting Started
