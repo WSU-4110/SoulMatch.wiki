@@ -127,11 +127,12 @@ Mahin Absent
 * 9:30 made buttons
 * 10:00 ended meeting
 
-Meeting Minutes 2/28/2023
+## 2/28/2023
 
 * Everyone here but Hadi
 * 5:30 Meeting Started
 * 5:35 deciding what to do in sprint 2
+
 1. Make one submit button for all images
 2. Chat System
 3. Implementing AI 
@@ -145,7 +146,7 @@ Meeting Minutes 2/28/2023
 * 5:51 Finish sprint 1 retrospective
 * 6:00 Finish meeting
 
-Priorities
+### Priorities
 
 1. Implementing AI
 2. View self profile and edit
@@ -163,16 +164,16 @@ AI
 View Bio
 Report Button
 
-Meeting Minutes: 3/17/2023
+## 3/17/2023
 
 * 6:01 meeting started: everyone here
 * 6:15 fixed error on my computer
 * 6:25 covered our todo list
 * 6:40 finished meeting
 
-Meeting Minutes 3/20/2023
+## 3/20/2023
 
-8:00 Meeting started everyone was here
-8:10 Bug fixes 
-9:00 Fixed About page
-10:00 Ended meeting
+* 8:00 Meeting started everyone was here
+* 8:10 Bug fixes 
+* 9:00 Fixed About page
+* 10:00 Ended meeting
