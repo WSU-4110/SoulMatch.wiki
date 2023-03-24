@@ -12,7 +12,7 @@
 * Personalization page
 
 ## Mahin:
-Create/Edit their Profile. (incomplete)
+* Create/Edit their Profile. (incomplete) (Main)
 
 ## Brent:
 * Store user review scores (backend) (stretch goal)
@@ -20,11 +20,11 @@ Create/Edit their Profile. (incomplete)
 
 ## Anirudh:
 * Store user review scores (backend) (stretch goal)
-*Notifications
+*Notifications (main)
 
 ## Hadi:
 * App performs in a smooth and stable fashion for the user (side goal)
-* edit pictures/personalization page
+* edit pictures/personalization page (Main)
 
 ## Augustine:
 * Leave scores on other users. (Main)
