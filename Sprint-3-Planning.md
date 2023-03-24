@@ -20,7 +20,8 @@
 
 ## Anirudh:
 * Store user review scores (backend) (stretch goal)
-*Notifications (main)
+* Notifications (main)
+* Chat function
 
 ## Hadi:
 * App performs in a smooth and stable fashion for the user (side goal)
