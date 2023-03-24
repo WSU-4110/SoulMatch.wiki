@@ -177,3 +177,10 @@ Report Button
 * 8:10 Bug fixes 
 * 9:00 Fixed About page
 * 10:00 Ended meeting
+
+Meeting Minutes 3/23/2023
+
+Meeting Started: 10:04
+* Sprint 2 Retrospective 10:06-10:10:21
+* Sprint 3 planning 10:21-10:46
+
