@@ -180,7 +180,7 @@ Report Button
 
 Meeting Minutes 3/23/2023
 
-Meeting Started: 10:04
+* Meeting Started: 10:04  Everyone was here
 * Sprint 2 Retrospective 10:06-10:10:21
 * Sprint 3 planning 10:21-10:46
-
+* Meeting Over: 3/23/2023
