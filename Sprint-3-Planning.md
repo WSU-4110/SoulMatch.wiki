@@ -1,3 +1,4 @@
+### Previous Goals
 * App performs in a smooth and stable fashion for the user
 * Block or report inappropriate users
 * Create/Edit their Profile.
@@ -5,27 +6,27 @@
 * Send Notifications when the Profile is Matched.
 * Send feedback to developers
 
-New Features: (Main)
+### New Features: (Main)
 * Leave scores on other users.
 * Store user review scores
 * Personalization page
 
-Mahin:
+## Mahin:
 Create/Edit their Profile. (incomplete)
 
-Brent:
+## Brent:
 * Store user review scores (backend) (stretch goal)
 * Maintains information securely (encryption) (Main)
 
-Anirudh:
+## Anirudh:
 * Store user review scores (backend) (stretch goal)
 *Notifications
 
-Hadi:
+## Hadi:
 * App performs in a smooth and stable fashion for the user (side goal)
 * edit pictures/personalization page
 
-Augustine:
+## Augustine:
 * Leave scores on other users. (Main)
 * Block or report inappropriate users (stretch goal)
 * Send feedback to developers (stretch)
