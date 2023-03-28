@@ -184,3 +184,10 @@ Meeting Minutes 3/23/2023
 * Sprint 2 Retrospective 10:06-10:10:21
 * Sprint 3 planning 10:21-10:46
 * Meeting Over: 3/23/2023
+
+Meeting Minutes 2/28/2023
+
+* Everyone is here
+* Meeting started at 5:30
+* Daily Standup: 5:47
+* Meeting ended 5:51
