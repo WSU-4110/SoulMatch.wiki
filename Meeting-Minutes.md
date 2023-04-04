@@ -185,9 +185,16 @@ Meeting Minutes 3/23/2023
 * Sprint 3 planning 10:21-10:46
 * Meeting Over: 3/23/2023
 
-Meeting Minutes 2/28/2023
+Meeting Minutes 3/28/2023
 
 * Everyone is here
 * Meeting started at 5:30
 * Daily Standup: 5:47
 * Meeting ended 5:51
+
+Meeting Minutes 4/4/2023
+
+* Hadi is not here
+* Meeting started at 5:36
+* Weekly Standup 5:38
+* Meeting ended 6:00
