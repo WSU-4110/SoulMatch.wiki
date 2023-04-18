@@ -198,3 +198,15 @@ Meeting Minutes 4/4/2023
 * Meeting started at 5:36
 * Weekly Standup 5:38
 * Meeting ended 6:00
+
+Meeting Minutes 4/17/2023
+
+* Bug fixes 10:00-10:45
+* Augustine Joins 10:40
+* merged files 10:50
+* Basic fixes of Review page
+
+Meeting Minutes 4/18/2023
+* 2:21 Everyone joins
+* We practice presentation
+* 2:35 Hadi leaves. Meeting Over 
