@@ -2,14 +2,14 @@ Sprint 1 planning
 
 * Log in/ register page
 
-*authentification page
+* authentification page
 
-*personalization page
+* personalization page
 
-*Create Database
+* Create Database
 
-*Connect Database to backend
+* Connect Database to backend
 
-*Logo creation
+* Logo creation
 
-*home page creation
+* home page creation
