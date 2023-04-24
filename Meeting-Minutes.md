@@ -210,3 +210,11 @@ Report Button
 * 2:21 Everyone joins
 * We practice presentation
 * 2:35 Hadi leaves. Meeting Over 
+
+## Meeting Minutes 4/23/2023
+* 8:00 Meeting started
+* 8:06 Augustine Joined
+* 8:00 Mahin and Brent bug testing for entire meeting
+* 8:30 Augustine does documentation
+* 8:45 Mahin does documentation
+* 10:00 Meeting finished. Hadi did not show up.
