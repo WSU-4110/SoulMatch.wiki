@@ -1,4 +1,4 @@
-Sprint 1 planning
+# Sprint 1 planning
 
 * Log in/ register page
 
