@@ -178,35 +178,35 @@ Report Button
 * 9:00 Fixed About page
 * 10:00 Ended meeting
 
-Meeting Minutes 3/23/2023
+**Meeting Minutes 3/23/2023**
 
 * Meeting Started: 10:04  Everyone was here
 * Sprint 2 Retrospective 10:06-10:10:21
 * Sprint 3 planning 10:21-10:46
 * Meeting Over: 3/23/2023
 
-Meeting Minutes 3/28/2023
+**Meeting Minutes 3/28/2023**
 
 * Everyone is here
 * Meeting started at 5:30
 * Daily Standup: 5:47
 * Meeting ended 5:51
 
-Meeting Minutes 4/4/2023
+**Meeting Minutes 4/4/2023**
 
 * Hadi is not here
 * Meeting started at 5:36
 * Weekly Standup 5:38
 * Meeting ended 6:00
 
-Meeting Minutes 4/17/2023
+**Meeting Minutes 4/17/2023**
 
 * Bug fixes 10:00-10:45
 * Augustine Joins 10:40
 * merged files 10:50
 * Basic fixes of Review page
 
-Meeting Minutes 4/18/2023
+**Meeting Minutes 4/18/2023**
 * 2:21 Everyone joins
 * We practice presentation
 * 2:35 Hadi leaves. Meeting Over 
